@@ -1,4 +1,4 @@
-import { SignedIn, SignedOut, SignInButton, UserButton, useUser } from '@clerk/clerk-react'
+import { SignedIn, SignedOut, SignInButton, UserButton, useUser } from '@clerk/react'
 import './App.css'
 
 function App() {
@@ -10,28 +10,28 @@ function App() {
         <h1>Cogle Space</h1>
 
         <div>
-          <SignedOut>
+          <show when="signed-out">
             <SignInButton mode="modal">
               <button style={{ padding: '0.5rem 1rem', cursor: 'pointer' }}>
                 Sign In
               </button>
             </SignInButton>
-          </SignedOut>
+          </show>
 
-          <SignedIn>
+          <show when="signed-in">
             <UserButton />
-          </SignedIn>
+          </show>
         </div>
       </header>
 
       <main style={{ marginTop: '2rem' }}>
-        <SignedOut>
+        <show when="signed-out">
           <p>Welcome! Sign in to access your Cogle Space dashboard.</p>
-        </SignedOut>
+        </show>
 
-        <SignedIn>
+        <show when="signed-in">
           <p>Welcome back, {user?.firstName || user?.primaryEmailAddress?.emailAddress}!</p>
-        </SignedIn>
+        </show>
       </main>
     </div>
   )
