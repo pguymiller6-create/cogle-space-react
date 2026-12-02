@@ -4,7 +4,7 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "cogle-space-attempt-3",
+	"name": "cogle-space-react",
 	"main": "worker/index.js",
 	"compatibility_date": "2026-11-29",
 	"assets": {
