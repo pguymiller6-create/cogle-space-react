@@ -24,13 +24,13 @@ function App() {
         </div>
       </header>
 
-      <main style={{ marginTop: '2rem' }}>
+      <main style={{ marginTop: '1rem' }}>
         <Show when="signed-out">
-          <p>Welcome! Sign in to access your Cogle Space dashboard.</p>
+          <p>Welcome! Sign in to access the Cogle library.</p>
         </Show>
 
         <Show when="signed-in">
-          <p>Welcome back, {user?.firstName || user?.primaryEmailAddress?.emailAddress}!</p>
+          <p>Welcome back, {user?.username || user?.primaryEmailAddress?.emailAddress}!</p>
         </Show>
       </main>
     </div>
