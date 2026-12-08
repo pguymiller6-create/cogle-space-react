@@ -12,7 +12,7 @@ function App() {
         <div>
           <Show when="signed-out">
             <SignInButton mode="modal">
-              <button style={{ padding: '0.5rem 1rem', cursor: 'pointer' }}>
+              <button style={{ padding: '0.5rem 1rem', cursor: 'pointer', backgroundColor: '#E59A54', color: 'white', border: 'none', borderRadius: '4px' }}>
                 Sign In
               </button>
             </SignInButton>
