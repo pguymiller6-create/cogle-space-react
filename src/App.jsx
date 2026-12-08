@@ -7,7 +7,7 @@ function App() {
   return (
     <div style={{ padding: '2rem', fontFamily: 'sans-serif' }}>
       <header style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-        <h1>Cogle Space</h1>
+        <image src="src/assets/favicon-logo.svg" alt="Cogle Logo" style={{ height: '40px' }} />
 
         <div>
           <Show when="signed-out">
