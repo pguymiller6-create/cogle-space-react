@@ -27,14 +27,12 @@ function App() {
                 render={
                   <span
                     className="inline-flex"
-                    ref={(el) => {
-                      if (!el) return
-                      const stripTitle = () => {
-                        el.querySelectorAll('[title]').forEach((node) => node.removeAttribute('title'))
+                    onPointerEnter={(e) => {
+                      const clear = (root) => {
+                        root.querySelectorAll('[title]').forEach((n) => n.removeAttribute('title'))
+                        root.querySelectorAll('*').forEach((n) => n.shadowRoot && clear(n.shadowRoot))
                       }
-                      stripTitle()
-                      const observer = new MutationObserver(stripTitle)
-                      observer.observe(el, { subtree: true, attributes: true, attributeFilter: ['title'] })
+                      clear(e.currentTarget)
                     }}
                   />
                 }
