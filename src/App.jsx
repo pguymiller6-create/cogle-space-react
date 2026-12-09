@@ -1,4 +1,5 @@
 import { Show, SignInButton, UserButton, useUser } from '@clerk/react'
+import { Button } from "@/components/ui/button"
 import './App.css'
 
 function App() {
@@ -12,9 +13,9 @@ function App() {
         <div>
           <Show when="signed-out">
             <SignInButton mode="modal">
-              <button style={{ padding: '0.5rem 1rem', cursor: 'pointer', backgroundColor: '#E59A54', color: 'white', border: 'none', borderRadius: '4px' }}>
+              <Button style={{ padding: '0.5rem 1rem', cursor: 'pointer', backgroundColor: '#E59A54', color: 'white', border: 'none', borderRadius: '4px' }}>
                 Sign In
-              </button>
+              </Button>
             </SignInButton>
           </Show>
 
