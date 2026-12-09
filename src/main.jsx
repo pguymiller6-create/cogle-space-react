@@ -18,9 +18,21 @@ createRoot(document.getElementById('root')).render(
       afterSignOutUrl="/"
       appearance={{
         theme: shadcn,
+        variables: {
+          spacing: '0.75rem',
+          fontSize: '0.8125rem',
+        },
+        options: {
+          socialButtonsVariant: 'iconButton',
+        },
+        elements: {
+          card: 'py-5 gap-3',
+          header: 'gap-1',
+          footerAction: 'py-2',
+        },
       }}
-    >
-      <App />
+>
+  <App />
     </ClerkProvider>
   </StrictMode>,
 )
