@@ -37,7 +37,7 @@ createRoot(document.getElementById('root')).render(
         },
       }}
 >
-  <TooltipProvider delayDuration={200}>
+  <TooltipProvider delay={500}>
     <App />
   </TooltipProvider>
     </ClerkProvider>

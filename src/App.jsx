@@ -23,7 +23,7 @@ function App() {
 
           <Show when="signed-in">
             <Tooltip>
-              <TooltipTrigger>
+              <TooltipTrigger render={<span className="inline-flex" />}>
                 <UserButton />
               </TooltipTrigger>
               <TooltipContent>
