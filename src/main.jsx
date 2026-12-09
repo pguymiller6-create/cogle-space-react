@@ -28,8 +28,8 @@ createRoot(document.getElementById('root')).render(
         elements: {
           card: 'py-5 gap-3',
           header: 'gap-1',
-          badge: hidden,
-          lastAuthenticationStrategyBadge: hidden,
+          badge: 'hidden',
+          lastAuthenticationStrategyBadge: 'hidden',
           footerAction: 'py-2',
         },
       }}

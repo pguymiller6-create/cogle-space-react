@@ -134,21 +134,17 @@
   }
 }
 
-.cl-socialButtons {
-  display: flex !important;
-}
-
 .cl-socialButtonsIconButton__google,
 .cl-socialButtonsBlockButton__google {
-  order: 1 !important;
+  order: 1;
 }
 
 .cl-socialButtonsIconButton__github,
 .cl-socialButtonsBlockButton__github {
-  order: 2 !important;
+  order: 2;
 }
 
 .cl-socialButtonsIconButton__gitlab,
 .cl-socialButtonsBlockButton__gitlab {
-  order: 3 !important;
+  order: 3;
 }
