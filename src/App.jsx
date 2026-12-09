@@ -1,5 +1,10 @@
 import { Show, SignInButton, UserButton, useUser } from '@clerk/react'
 import { Button } from "@/components/ui/button"
+import {
+  Tooltip,
+  TooltipContent,
+  TooltipTrigger,
+} from "@/components/ui/tooltip"
 
 function App() {
   const { user } = useUser()
@@ -17,7 +22,14 @@ function App() {
           </Show>
 
           <Show when="signed-in">
-            <UserButton />
+            <Tooltip>
+              <TooltipTrigger>
+                <UserButton />
+              </TooltipTrigger>
+              <TooltipContent>
+                <p>{user?.username || user?.primaryEmailAddress?.emailAddress}</p>
+              </TooltipContent>
+            </Tooltip>
           </Show>
         </div>
       </header>
