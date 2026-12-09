@@ -133,21 +133,3 @@
     @apply font-sans;
   }
 }
-
-.cl-socialButtons > div:has(.cl-socialButtonsIconButton__google, .cl-socialButtonsBlockButton__google),
-.cl-socialButtons > .cl-socialButtonsIconButton__google,
-.cl-socialButtons > .cl-socialButtonsBlockButton__google {
-  order: 1 !important;
-}
-
-.cl-socialButtons > div:has(.cl-socialButtonsIconButton__github, .cl-socialButtonsBlockButton__github),
-.cl-socialButtons > .cl-socialButtonsIconButton__github,
-.cl-socialButtons > .cl-socialButtonsBlockButton__github {
-  order: 2 !important;
-}
-
-.cl-socialButtons > div:has(.cl-socialButtonsIconButton__gitlab, .cl-socialButtonsBlockButton__gitlab),
-.cl-socialButtons > .cl-socialButtonsIconButton__gitlab,
-.cl-socialButtons > .cl-socialButtonsBlockButton__gitlab {
-  order: 3 !important;
-}

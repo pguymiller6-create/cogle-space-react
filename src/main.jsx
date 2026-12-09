@@ -31,6 +31,8 @@ createRoot(document.getElementById('root')).render(
           badge: 'hidden',
           lastAuthenticationStrategyBadge: 'hidden',
           footerAction: 'py-2',
+          avatarBox: 'bg-background',
+          avatarImage: 'bg-background',
         },
       }}
 >
