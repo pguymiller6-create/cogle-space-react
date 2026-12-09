@@ -17,7 +17,7 @@ createRoot(document.getElementById('root')).render(
       publishableKey={PUBLISHABLE_KEY}
       afterSignOutUrl="/"
       appearance={{
-        baseTheme: shadcn,
+        theme: shadcn,
       }}
     >
       <App />

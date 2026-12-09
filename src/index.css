@@ -1,7 +1,7 @@
 @import "tailwindcss";
+@import "@clerk/ui/themes/shadcn.css";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
-@import "@clerk/ui/themes/shadcn.css";
 @import "@fontsource-variable/instrument-sans";
 
 @custom-variant dark (&:is(.dark *));
@@ -85,6 +85,7 @@
 }
 
 .dark {
+  color-scheme: dark;
   --background: #1c1b19;
   --foreground: #f7f3ea;
   --card: #1c1b19;
