@@ -133,3 +133,22 @@
     @apply font-sans;
   }
 }
+
+.cl-socialButtons {
+  display: flex !important;
+}
+
+.cl-socialButtonsIconButton__google,
+.cl-socialButtonsBlockButton__google {
+  order: 1 !important;
+}
+
+.cl-socialButtonsIconButton__github,
+.cl-socialButtonsBlockButton__github {
+  order: 2 !important;
+}
+
+.cl-socialButtonsIconButton__gitlab,
+.cl-socialButtonsBlockButton__gitlab {
+  order: 3 !important;
+}
