@@ -23,7 +23,22 @@ function App() {
 
           <Show when="signed-in">
             <Tooltip>
-              <TooltipTrigger render={<span className="inline-flex" />}>
+              <TooltipTrigger
+                render={
+                  <span
+                    className="inline-flex"
+                    ref={(el) => {
+                      if (!el) return
+                      const stripTitle = () => {
+                        el.querySelectorAll('[title]').forEach((node) => node.removeAttribute('title'))
+                      }
+                      stripTitle()
+                      const observer = new MutationObserver(stripTitle)
+                      observer.observe(el, { subtree: true, attributes: true, attributeFilter: ['title'] })
+                    }}
+                  />
+                }
+              >
                 <UserButton />
               </TooltipTrigger>
               <TooltipContent>
