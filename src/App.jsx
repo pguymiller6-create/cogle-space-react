@@ -37,7 +37,12 @@ function App() {
                   />
                 }
               >
-                <UserButton />
+                <UserButton
+                appearance={{
+                  elements: {
+                    userButtonTrigger: "before:hidden hover:before:hidden focus:shadow-none",
+                  },
+                }} />
               </TooltipTrigger>
               <TooltipContent>
                 <p>{user?.username || user?.primaryEmailAddress?.emailAddress}</p>
