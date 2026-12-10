@@ -12,10 +12,9 @@ function App() {
 
   return (
     <div className="min-h-svh p-8 font-sans">
-      <header className="flex items-center justify-between" style={{ marginTop: '-1rem', marginBottom: '-0.6rem' }}>
+      <header className="flex flex-col items-center gap-4 md:flex-row md:justify-between md:-mt-4 md:-mb-2.5">
         <img src="/Cogle.svg" alt="Cogle Logo" className="h-10" />
-
-        <div>
+        <div className="flex flex-wrap items-center justify-center md:justify-end gap-2">
           <Button variant="outline" style={{ marginRight: '0.5rem' }}>About</Button>
           <Button variant="outline" style={{ marginRight: '0.5rem' }}>Donations</Button>
           <Button variant="outline" style={{ marginRight: '0.5rem' }}>Dashboard</Button>
@@ -62,8 +61,8 @@ function App() {
       <main className="mt-6">
         <Show when="signed-out">
         </Show>
-        <div className="flex flex-col md:flex-row md:flex-wrap gap-4 justify-center">
-          <Card  className="mt-4 p-4 w-full md:w-[31%] md:min-w-[250px]">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <Card className="mt-4 p-4">
             <CardContent>
               <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 1</h2>
               <p className="text-muted-foreground">
@@ -72,7 +71,7 @@ function App() {
               <Button variant="default" style={{ marginTop: '0.5rem', alignItems: 'left' }}>Learn More</Button>
             </CardContent>
           </Card>
-                    <Card  className="mt-4 p-4 w-full md:w-[31%] md:min-w-[250px]">
+                    <Card  className="mt-4 p-4">
             <CardContent>
               <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 2</h2>
               <p className="text-muted-foreground">
@@ -81,7 +80,7 @@ function App() {
               <Button variant="default" style={{ marginTop: '0.5rem', alignItems: 'left' }}>Learn More</Button>
             </CardContent>
           </Card>
-                    <Card  className="mt-4 p-4 w-full md:w-[31%] md:min-w-[250px]">
+                    <Card  className="mt-4 p-4">
             <CardContent>
               <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 3</h2>
               <p className="text-muted-foreground">
