@@ -62,7 +62,7 @@ function App() {
           </p>
         </Show>
         <div>
-          <Card>
+          <Card style={{ marginTop: '1rem', padding: '1rem', width: '33%' }}>
             <CardContent>
               <p>Total free HTML templates: <span id="template-count">Loading...</span></p>
             </CardContent>
