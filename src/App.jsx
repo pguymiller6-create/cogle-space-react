@@ -57,14 +57,21 @@ function App() {
       <h1 className="text-foreground" style={{ fontSize: '2rem', margin: '1rem 0' }}>Your frontend made easy.</h1>
       <main className="mt-6">
         <Show when="signed-out">
-          <p className="text-muted-foreground">
-            Welcome! Sign in to access the full features of Cogle, including saving your work and collaborating with others.
-          </p>
         </Show>
-        <div>
-          <Card style={{ marginTop: '1rem', padding: '1rem', width: '33%' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap balance', gap: '1rem', justifyContent: 'space-between' }}>
+          <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%' }}>
             <CardContent>
-              <p>Total free HTML templates: <span id="template-count">Loading...</span></p>
+              <h2>Total free HTML templates: <span id="template-count">Loading...</span></h2>
+            </CardContent>
+          </Card>
+                    <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%' }}>
+            <CardContent>
+              <h2>Card2 <span id="template-count">Loading...</span></h2>
+            </CardContent>
+          </Card>
+                    <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%' }}>
+            <CardContent>
+              <h2>Card3 <span id="template-count">Loading...</span></h2>
             </CardContent>
           </Card>
         </div>
