@@ -55,15 +55,15 @@ function App() {
         </div>
       </header>
       <hr className="-mx-8 my-6 border-t border-border" />
-      <h1 className="text-foreground" style={{ fontSize: '2rem', margin: '1rem 0', marginTop: '9rem' }}>Your frontend made easy.</h1>
-      <p className="text-muted-foreground" style={{ fontSize: '1.25rem', margin: '0 0 1rem 0' }}>Cogle is a library of pre-built, customizable components for your next project.</p>
+      <h1 className="text-foreground" style={{ fontSize: '2.3rem', margin: '1rem 0', marginTop: '9rem' }}><strong>Your Front-end Web <br /> Development made easy.</strong></h1>
+      <p className="text-muted-foreground" style={{ fontSize: '1.25rem', marginBottom: '1.25rem', marginTop: '-1.25rem' }}>Cogle is a library of pre-built, customizable components for your next project.</p>
       <Button variant="default">Get Started</Button>
       <Button variant="outline" style={{ marginLeft: '0.5rem' }}>Learn More</Button>
       <main className="mt-6">
         <Show when="signed-out">
         </Show>
-        <div style={{ display: 'flex', flexWrap: 'wrap balance', gap: '1rem', justifyContent: 'space-between' }}>
-          <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%' }}>
+        <div style={{ display: 'flex', flexWrap: 'wrap balance', gap: '1rem', justifyContent: 'center' }}>
+          <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%', minWidth: '250px' }}>
             <CardContent>
               <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 1</h2>
               <p className="text-muted-foreground">
@@ -72,7 +72,7 @@ function App() {
               <Button variant="default" style={{ marginTop: '0.5rem', alignItems: 'left' }}>Learn More</Button>
             </CardContent>
           </Card>
-                    <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%' }}>
+                    <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%', minWidth: '250px' }}>
             <CardContent>
               <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 2</h2>
               <p className="text-muted-foreground">
@@ -81,7 +81,7 @@ function App() {
               <Button variant="default" style={{ marginTop: '0.5rem', alignItems: 'left' }}>Learn More</Button>
             </CardContent>
           </Card>
-                    <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%' }}>
+                    <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%', minWidth: '250px' }}>
             <CardContent>
               <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 3</h2>
               <p className="text-muted-foreground">
