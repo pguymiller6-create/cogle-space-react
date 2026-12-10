@@ -54,8 +54,9 @@ function App() {
 
       <main className="mt-6">
         <Show when="signed-out">
+          <h1 className="text-foreground">HTML made easy.</h1>
           <p className="text-muted-foreground">
-            Welcome! Sign in to access the Cogle library.
+            Welcome! Sign in to access the full features of Cogle, including saving your work and collaborating with others.
           </p>
         </Show>
 
