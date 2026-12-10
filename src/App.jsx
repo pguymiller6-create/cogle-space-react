@@ -12,12 +12,12 @@ function App() {
 
   return (
     <div className="min-h-svh p-8 font-sans">
-      <header className="flex flex-col items-center gap-4 md:flex-row md:justify-between md:-mt-4 md:-mb-2.5">
+      <header className="flex items-center justify-between -mt-4 -mb-2.5">
         <img src="/Cogle.svg" alt="Cogle Logo" className="h-10" />
-        <div className="flex flex-wrap items-center justify-center md:justify-end gap-2">
-          <Button variant="outline" style={{ marginRight: '0.5rem' }}>About</Button>
-          <Button variant="outline" style={{ marginRight: '0.5rem' }}>Donations</Button>
-          <Button variant="outline" style={{ marginRight: '0.5rem' }}>Dashboard</Button>
+          <div className="flex items-center gap-2">
+          <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>About</Button>
+          <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Donations</Button>
+          <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Dashboard</Button>
           <Show when="signed-out">
             <SignUpButton mode="modal">
               <Button>Get Started</Button>
