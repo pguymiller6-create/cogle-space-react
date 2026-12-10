@@ -61,17 +61,20 @@ function App() {
         <div style={{ display: 'flex', flexWrap: 'wrap balance', gap: '1rem', justifyContent: 'space-between' }}>
           <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%' }}>
             <CardContent>
-              <h2>Total free HTML templates: <span id="template-count">Loading...</span></h2>
+              <h2>Heading: Card 1</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis.</p>
             </CardContent>
           </Card>
                     <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%' }}>
             <CardContent>
-              <h2>Card2 <span id="template-count">Loading...</span></h2>
+              <h2>Heading: Card 2</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis.</p>
             </CardContent>
           </Card>
                     <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%' }}>
             <CardContent>
-              <h2>Card3 <span id="template-count">Loading...</span></h2>
+              <h2>Heading: Card 3</h2>
+              <p>Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis.</p>
             </CardContent>
           </Card>
         </div>
