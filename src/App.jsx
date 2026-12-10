@@ -62,7 +62,7 @@ function App() {
       <main className="mt-6">
         <Show when="signed-out">
         </Show>
-        <div style={{ display: 'flex', flexWrap: 'wrap balance', gap: '1rem', justifyContent: 'center' }}>
+        <div className="flex flex-col md:flex-row md:flex-wrap gap-4 justify-center">
           <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%', minWidth: '250px' }}>
             <CardContent>
               <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 1</h2>
