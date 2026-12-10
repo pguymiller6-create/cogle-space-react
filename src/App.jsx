@@ -1,4 +1,4 @@
-import { Show, SignInButton, UserButton, useUser } from '@clerk/react'
+import { Show, SignUpButton, UserButton, useUser } from '@clerk/react'
 import { Button } from "@/components/ui/button"
 import {
   Tooltip,
@@ -20,9 +20,9 @@ function App() {
           <Button variant="outline" style={{ marginRight: '0.5rem' }}>Donations</Button>
           <Button variant="outline" style={{ marginRight: '0.5rem' }}>Dashboard</Button>
           <Show when="signed-out">
-            <SignInButton mode="modal">
-              <Button>Sign In</Button>
-            </SignInButton>
+            <SignUpButton mode="modal">
+              <Button>Get Started</Button>
+            </SignUpButton>
           </Show>
           <Show when="signed-in">
             <Tooltip>
