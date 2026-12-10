@@ -12,7 +12,7 @@ function App() {
 
   return (
     <div className="min-h-svh p-8 font-sans">
-      <header className="flex items-center justify-between">
+      <header className="flex items-center justify-between" style={{ marginTop: '-1rem', marginBottom: '-0.6rem' }}>
         <img src="/Cogle.svg" alt="Cogle Logo" className="h-10" />
 
         <div>
@@ -54,27 +54,40 @@ function App() {
           </Show>
         </div>
       </header>
-      <h1 className="text-foreground" style={{ fontSize: '2rem', margin: '1rem 0' }}>Your frontend made easy.</h1>
+      <hr className="-mx-8 my-6 border-t border-border" />
+      <h1 className="text-foreground" style={{ fontSize: '2rem', margin: '1rem 0', marginTop: '9rem' }}>Your frontend made easy.</h1>
+      <p className="text-muted-foreground" style={{ fontSize: '1.25rem', margin: '0 0 1rem 0' }}>Cogle is a library of pre-built, customizable components for your next project.</p>
+      <Button variant="default">Get Started</Button>
+      <Button variant="outline" style={{ marginLeft: '0.5rem' }}>Learn More</Button>
       <main className="mt-6">
         <Show when="signed-out">
         </Show>
         <div style={{ display: 'flex', flexWrap: 'wrap balance', gap: '1rem', justifyContent: 'space-between' }}>
           <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%' }}>
             <CardContent>
-              <h2>Heading: Card 1</h2>
-              <p>Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis.</p>
+              <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 1</h2>
+              <p className="text-muted-foreground">
+                Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis.
+              </p>
+              <Button variant="default" style={{ marginTop: '0.5rem', alignItems: 'left' }}>Learn More</Button>
             </CardContent>
           </Card>
                     <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%' }}>
             <CardContent>
-              <h2>Heading: Card 2</h2>
-              <p>Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis.</p>
+              <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 2</h2>
+              <p className="text-muted-foreground">
+                Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis.
+              </p>
+              <Button variant="default" style={{ marginTop: '0.5rem', alignItems: 'left' }}>Learn More</Button>
             </CardContent>
           </Card>
                     <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%' }}>
             <CardContent>
-              <h2>Heading: Card 3</h2>
-              <p>Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis.</p>
+              <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 3</h2>
+              <p className="text-muted-foreground">
+                Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis.
+              </p>
+              <Button variant="default" style={{ marginTop: '0.5rem', alignItems: 'left' }}>Learn More</Button>
             </CardContent>
           </Card>
         </div>
