@@ -5,6 +5,7 @@ import {
   TooltipContent,
   TooltipTrigger,
 } from "@/components/ui/tooltip"
+import { Card, CardContent } from './components/ui/card'
 
 function App() {
   const { user } = useUser()
@@ -23,7 +24,6 @@ function App() {
               <Button>Sign In</Button>
             </SignInButton>
           </Show>
-
           <Show when="signed-in">
             <Tooltip>
               <TooltipTrigger
@@ -54,14 +54,20 @@ function App() {
           </Show>
         </div>
       </header>
-      <h1 className="text-foreground" style={{ fontSize: '2rem' }}>Your frontend made easy.</h1>
+      <h1 className="text-foreground" style={{ fontSize: '2rem', margin: '1rem 0' }}>Your frontend made easy.</h1>
       <main className="mt-6">
         <Show when="signed-out">
           <p className="text-muted-foreground">
             Welcome! Sign in to access the full features of Cogle, including saving your work and collaborating with others.
           </p>
         </Show>
-
+        <div>
+          <Card>
+            <CardContent>
+              <p>Total free HTML templates: <span id="template-count">Loading...</span></p>
+            </CardContent>
+          </Card>
+        </div>
         <Show when="signed-in">
           <p>
             Welcome back, {user?.username || user?.primaryEmailAddress?.emailAddress}!
