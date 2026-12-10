@@ -63,7 +63,7 @@ function App() {
         <Show when="signed-out">
         </Show>
         <div className="flex flex-col md:flex-row md:flex-wrap gap-4 justify-center">
-          <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%', minWidth: '250px' }}>
+          <Card  className="mt-4 p-4 w-full md:w-[31%] md:min-w-[250px]">
             <CardContent>
               <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 1</h2>
               <p className="text-muted-foreground">
@@ -72,7 +72,7 @@ function App() {
               <Button variant="default" style={{ marginTop: '0.5rem', alignItems: 'left' }}>Learn More</Button>
             </CardContent>
           </Card>
-                    <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%', minWidth: '250px' }}>
+                    <Card  className="mt-4 p-4 w-full md:w-[31%] md:min-w-[250px]">
             <CardContent>
               <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 2</h2>
               <p className="text-muted-foreground">
@@ -81,7 +81,7 @@ function App() {
               <Button variant="default" style={{ marginTop: '0.5rem', alignItems: 'left' }}>Learn More</Button>
             </CardContent>
           </Card>
-                    <Card style={{ marginTop: '1rem', padding: '1rem', width: '31%', minWidth: '250px' }}>
+                    <Card  className="mt-4 p-4 w-full md:w-[31%] md:min-w-[250px]">
             <CardContent>
               <h2 style={{ fontSize: '1.25rem', margin: '0 0 0.5rem 0' }}>Heading: Card 3</h2>
               <p className="text-muted-foreground">
