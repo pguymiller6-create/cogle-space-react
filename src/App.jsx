@@ -15,6 +15,9 @@ function App() {
         <img src="/Cogle.svg" alt="Cogle Logo" className="h-10" />
 
         <div>
+          <Button variant="outline" style={{ marginRight: '0.5rem' }}>About</Button>
+          <Button variant="outline" style={{ marginRight: '0.5rem' }}>Donations</Button>
+          <Button variant="outline" style={{ marginRight: '0.5rem' }}>Dashboard</Button>
           <Show when="signed-out">
             <SignInButton mode="modal">
               <Button>Sign In</Button>
@@ -51,10 +54,9 @@ function App() {
           </Show>
         </div>
       </header>
-
+      <h1 className="text-foreground" style={{ fontSize: '2rem' }}>Your frontend made easy.</h1>
       <main className="mt-6">
         <Show when="signed-out">
-          <h1 className="text-foreground">HTML made easy.</h1>
           <p className="text-muted-foreground">
             Welcome! Sign in to access the full features of Cogle, including saving your work and collaborating with others.
           </p>
