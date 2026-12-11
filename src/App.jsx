@@ -8,6 +8,8 @@ import {
 import { Routes, Route, Link } from 'react-router-dom'
 import Home from './pages/Home'
 import About from './pages/About'
+import Donate from './pages/Donate'
+import Dashboard from './pages/Dashboard'
 
 function App() {
   const { user } = useUser()
@@ -15,11 +17,19 @@ function App() {
   return (
     <div className="min-h-svh p-8 font-sans">
       <header className="flex items-center justify-between -mt-4 -mb-2.5">
-        <img src="/Cogle.svg" alt="Cogle Logo" className="h-10" />
+        <Link to="/">
+          <img src="/Cogle.svg" alt="Cogle Logo" className="h-10" />
+        </Link>
           <div className="flex items-center gap-2">
-          <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>About</Button>
-          <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Donations</Button>
-          <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Dashboard</Button>
+            <Link to="/About">
+              <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>About</Button>
+            </Link>
+            <Link to="/Donate">
+              <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Donations</Button>
+            </Link>
+            <Link to="/Dashboard">
+              <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Dashboard</Button>
+            </Link>
           <Show when="signed-out">
             <SignInButton mode="modal">
               <Button variant="outline" style={{ marginRight: '0.5rem' }}>Sign In</Button>
@@ -61,7 +71,9 @@ function App() {
       <hr className="-mx-8 my-6 border-t border-border" />
       <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
+        <Route path="/About" element={<About />} />
+        <Route path="/Donate" element={<Donate />} />
+        <Route path="/Dashboard" element={<Dashboard />} />
       </Routes>
     </div>
   )

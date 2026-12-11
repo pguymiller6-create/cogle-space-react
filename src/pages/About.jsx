@@ -3,7 +3,7 @@ export default function About() {
     <div className="mt-12">
       <h1 className="text-3xl font-bold">About Cogle</h1>
       <p className="text-muted-foreground mt-2">
-        Your content here.
+        Stuff goes here.
       </p>
     </div>
   )
