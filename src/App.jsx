@@ -11,6 +11,7 @@ import About from './pages/About'
 import Donate from './pages/Donate'
 import Dashboard from './pages/Dashboard'
 import Pagenotfound from './pages/Pagenotfound'
+import Library from './pages/Library'
 
 function App() {
   const { user } = useUser()
@@ -22,8 +23,8 @@ function App() {
           <img src="/Cogle.svg" alt="Cogle Logo" className="h-10" />
         </Link>
           <div className="flex items-center gap-2">
-            <Link to="/About">
-              <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>About</Button>
+            <Link to="/Library">
+              <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Library</Button>
             </Link>
             <Link to="/Donate">
               <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Donations</Button>
@@ -75,6 +76,7 @@ function App() {
         <Route path="/About" element={<About />} />
         <Route path="/Donate" element={<Donate />} />
         <Route path="/Dashboard" element={<Dashboard />} />
+        <Route path="/Library" element={<Library />} />
         <Route path="*" element={<Pagenotfound />} />
       </Routes>
     </div>

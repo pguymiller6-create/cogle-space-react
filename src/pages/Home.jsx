@@ -13,8 +13,15 @@ export default function Home() {
       <p className="text-muted-foreground" style={{ fontSize: '1.25rem', marginBottom: '1.25rem', marginTop: '-1.25rem' }}>
         Cogle is a library of pre-built, customizable components for your next project.
       </p>
-      <Button variant="default">Get Started</Button>
-      <Button variant="outline" style={{ marginLeft: '0.5rem' }}>Learn More</Button>
+      <show when="signed-out">
+        <Button variant="default">Get Started</Button>
+      </show>
+      <show when="signed-in">
+        <Button variant="default">Explore the library</Button>
+      </show>
+      <link to="/About">
+        <Button variant="outline" style={{ marginLeft: '0.5rem' }}>Learn More</Button>
+      </link>
 
       <main className="mt-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

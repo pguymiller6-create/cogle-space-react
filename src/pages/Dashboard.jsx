@@ -1,4 +1,4 @@
-export default function About() {
+export default function Dashboard() {
   return (
     <div className="mt-12">
       <h1 className="text-3xl font-bold">Cogle Dashboard</h1>
