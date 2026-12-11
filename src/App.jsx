@@ -1,4 +1,4 @@
-import { Show, SignUpButton, UserButton, useUser } from '@clerk/react'
+import { Show, SignInButton, SignUpButton, UserButton, useUser } from '@clerk/react'
 import { Button } from "@/components/ui/button"
 import {
   Tooltip,
@@ -19,6 +19,9 @@ function App() {
           <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Donations</Button>
           <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Dashboard</Button>
           <Show when="signed-out">
+            <SignInButton mode="modal">
+              <Button variant="outline" style={{ marginRight: '0.5rem' }}>Sign In</Button>
+            </SignInButton>
             <SignUpButton mode="modal">
               <Button>Get Started</Button>
             </SignUpButton>
@@ -64,8 +67,6 @@ function App() {
       <Button variant="default">Get Started</Button>
       <Button variant="outline" style={{ marginLeft: '0.5rem' }}>Learn More</Button>
       <main className="mt-6">
-        <Show when="signed-out">
-        </Show>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <Card className="mt-4 p-4">
             <CardContent>
@@ -73,7 +74,7 @@ function App() {
               <p className="text-muted-foreground">
                 Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis.
               </p>
-              <Button variant="default" style={{ marginTop: '0.5rem', alignItems: 'left' }}>Learn More</Button>
+              <Button variant="default" style={{ marginTop: '0.5rem' }}>Learn More</Button>
             </CardContent>
           </Card>
                     <Card  className="mt-4 p-4">
@@ -82,7 +83,7 @@ function App() {
               <p className="text-muted-foreground">
                 Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis.
               </p>
-              <Button variant="default" style={{ marginTop: '0.5rem', alignItems: 'left' }}>Learn More</Button>
+              <Button variant="default" style={{ marginTop: '0.5rem' }}>Learn More</Button>
             </CardContent>
           </Card>
                     <Card  className="mt-4 p-4">
@@ -91,15 +92,10 @@ function App() {
               <p className="text-muted-foreground">
                 Lorem ipsum dolor sit amet consectetur adipiscing elit quisque faucibus ex sapien vitae pellentesque sem placerat in id cursus mi pretium tellus duis.
               </p>
-              <Button variant="default" style={{ marginTop: '0.5rem', alignItems: 'left' }}>Learn More</Button>
+              <Button variant="default" style={{ marginTop: '0.5rem' }}>Learn More</Button>
             </CardContent>
           </Card>
         </div>
-        <Show when="signed-in">
-          <p>
-            Welcome back, {user?.username || user?.primaryEmailAddress?.emailAddress}!
-          </p>
-        </Show>
       </main>
     </div>
   )
