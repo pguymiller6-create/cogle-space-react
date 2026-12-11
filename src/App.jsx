@@ -10,6 +10,7 @@ import Home from './pages/Home'
 import About from './pages/About'
 import Donate from './pages/Donate'
 import Dashboard from './pages/Dashboard'
+import Pagenotfound from './pages/Pagenotfound'
 
 function App() {
   const { user } = useUser()
@@ -74,7 +75,7 @@ function App() {
         <Route path="/About" element={<About />} />
         <Route path="/Donate" element={<Donate />} />
         <Route path="/Dashboard" element={<Dashboard />} />
-        <Route path="*" element={<Home/>} /> {/*This will redirect to the home page if the user enters a non-existent route */}
+        <Route path="*" element={<Pagenotfound />} /> {/*This will redirect to the 404 if the user enters a non-existent route */}
       </Routes>
     </div>
   )
