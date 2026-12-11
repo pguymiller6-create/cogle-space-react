@@ -74,6 +74,7 @@ function App() {
         <Route path="/About" element={<About />} />
         <Route path="/Donate" element={<Donate />} />
         <Route path="/Dashboard" element={<Dashboard />} />
+        <Route path="*" element={<Home/>} /> {/*This will redirect to the home page if the user enters a non-existent route */}
       </Routes>
     </div>
   )
