@@ -15,9 +15,9 @@ function App() {
       <header className="flex items-center justify-between -mt-4 -mb-2.5">
         <img src="/Cogle.svg" alt="Cogle Logo" className="h-10" />
           <div className="flex items-center gap-2">
-          <Button className="hidden md:block" variant="default" style={{ marginRight: '0.5rem', backgroundColor: '#4faedf', border: '1px solid #4faedf' }}>About</Button>
-          <Button className="hidden md:block" variant="default" style={{ marginRight: '0.5rem', backgroundColor: '#4faedf', border: '1px solid #4faedf' }}>Donations</Button>
-          <Button className="hidden md:block" variant="default" style={{ marginRight: '0.5rem', backgroundColor: '#4faedf', border: '1px solid #4faedf' }}>Dashboard</Button>
+          <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>About</Button>
+          <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Donations</Button>
+          <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Dashboard</Button>
           <Show when="signed-out">
             <SignInButton mode="modal">
               <Button variant="outline" style={{ marginRight: '0.5rem' }}>Sign In</Button>
