@@ -7,6 +7,7 @@ import {
 } from "@/components/ui/tooltip"
 import { Routes, Route, Link } from 'react-router-dom'
 import Home from './pages/Home'
+import About from './pages/About'
 
 function App() {
   const { user } = useUser()
