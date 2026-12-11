@@ -16,10 +16,12 @@ export default function Home() {
         Cogle is a library of pre-built, customizable components for your next project.
       </p>
       <Show when="signed-out">
-        <Button variant="default">Get Started</Button>
+        <SignUpButton mode="modal">
+          <Button variant="default">Get Started</Button>
+        </SignUpButton>
       </Show>
       <Show when="signed-in">
-        <Button variant="default">Explore the library</Button>
+        <Button>Explore the library</Button>
       </Show>
       <Link to="/About">
         <Button variant="outline" style={{ marginLeft: '0.5rem' }}>Learn More</Button>
