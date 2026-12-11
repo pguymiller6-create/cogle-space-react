@@ -75,7 +75,7 @@ function App() {
         <Route path="/About" element={<About />} />
         <Route path="/Donate" element={<Donate />} />
         <Route path="/Dashboard" element={<Dashboard />} />
-        <Route path="*" element={<Pagenotfound />} /> {/*This will redirect to the 404 if the user enters a non-existent route */}
+        <Route path="*" element={<Pagenotfound />} /> {/*This will redirect to the 404  if the user enters a non-existent route */}
       </Routes>
     </div>
   )
