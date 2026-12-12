@@ -32,6 +32,7 @@ function App() {
             <Link to="/Dashboard">
               <Button className="hidden md:block" variant="outline" style={{ marginRight: '0.5rem' }}>Dashboard</Button>
             </Link>
+            <div className="hidden md:block h-5 w-[1px] bg-border mx-1" aria-hidden="true" />
           <Show when="signed-out">
             <SignInButton mode="modal">
               <Button variant="outline" style={{ marginRight: '0.5rem' }}>Sign In</Button>
